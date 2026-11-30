@@ -35,6 +35,8 @@
 
 ## 🛠️ Tech Stack
 
+## 🛠️ Tech Stack
+
 <table>
   <tr>
     <td align="center" width="140"><b>Frontend</b></td>
@@ -58,6 +60,14 @@
     <td align="center"><b>Desktop &amp; Tools</b></td>
     <td>
       <img src="https://skillicons.dev/icons?i=electron,vite,git,github,vscode,postman&perline=10" alt="Tools" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>AI Tools</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" />
+      <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude" />
+      <img src="https://img.shields.io/badge/Google_AI_Studio-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google AI Studio" />
     </td>
   </tr>
 </table>
