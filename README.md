@@ -1,99 +1,103 @@
-<h1 align="center">Muhammad Talal Liaquat</h1>
+<div align="center">
 
-<h3 align="center">
-MERN Stack Developer | Building Scalable, Responsive & User-Centric Web Applications
-</h3>
+# Hi, I'm Muhammad Talal Liaquat 👋
 
-<p align="center">
-Passionate Full Stack Developer specializing in modern JavaScript technologies.
-I enjoy transforming ideas into high-performance web applications with clean code,
-intuitive user experiences, and scalable architectures.
+<a href="https://portfolio-talalliaquat.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;Building+scalable%2C+user-centric+web+apps;React+%7C+Next.js+%7C+Node.js+%7C+TypeScript" alt="Typing intro" />
+</a>
+
+<p>
+  I build fast, responsive, and scalable web applications with modern JavaScript.<br/>
+  I care about clean code, intuitive user experiences, and architectures that grow with the product.
 </p>
 
-<p align="center">
-  <a href="https://portfolio-talalliaquat.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-blue?style=for-the-badge" />
-  </a>
-  <a href="https://www.linkedin.com/in/m-talalliaquat/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
-  </a>
+<p>
+  <a href="https://portfolio-talalliaquat.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/m-talalliaquat/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:muhammadtalalliaquat@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=muhammadtalalliaquat&style=for-the-badge&color=7AA2F7&label=Profile+Views" alt="Profile views" />
 </p>
+
+</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 🚀 MERN Stack Developer
-- 💡 Passionate about building modern and scalable web applications
-- 🎯 Focused on writing clean, maintainable, and reusable code
-- 📱 Experienced in responsive web development and REST API integration
-- 🌱 Currently exploring advanced system design and cloud technologies
-- 🤝 Open to freelance projects, collaborations, and full-time opportunities
+- 🚀 **Full Stack MERN Developer** who turns ideas into production-ready web apps
+- 🧩 I write **clean, maintainable, reusable** code with a focus on performance
+- 📱 Experienced in **responsive UI** and **REST API** design and integration
+- 🖥️ I also build **cross-platform desktop apps** with Electron + React
+- 🌱 Currently learning **system design** and **cloud architecture**
+- 🤝 Open to **freelance work, collaborations, and full-time roles**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### Frontend
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Redux Toolkit](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![DaisyUI](https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white)
-
-### Backend
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-
-### Database & Cloud
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<table>
+  <tr>
+    <td align="center" width="140"><b>Frontend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,materialui,bootstrap&perline=10" alt="Frontend skills" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=nodejs,express&perline=10" alt="Backend skills" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Database &amp; Cloud</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,firebase,mysql,vercel&perline=10" alt="Database and cloud skills" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>Desktop &amp; Tools</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=electron,vite,git,github,vscode,postman&perline=10" alt="Tools" />
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📈 GitHub Statistics
+## 🚀 Featured Projects
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=muhammadtalalliaquat&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=muhammadtalalliaquat&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadtalalliaquat&layout=compact&theme=tokyonight" />
-</p>
+| Project | Description | Stack |
+|---|---|---|
+| **[XStream Media Player](https://github.com/muhammadtalalliaquat/REPO_NAME)** | A desktop IPTV player with live TV, movies, and series, cloud-synced accounts, and Picture-in-Picture | Electron · React · TypeScript · Vite · Firebase |
+| **[Project Two](https://github.com/muhammadtalalliaquat/REPO_NAME)** | One-line description of what it does and who it's for | MongoDB · Express · React · Node |
+| **[Project Three](https://github.com/muhammadtalalliaquat/REPO_NAME)** | One-line description of what it does and who it's for | Next.js · Tailwind · Firebase |
 
 ---
 
-## 📫 Contact Me
+## 📈 GitHub Stats
 
-📧 Email: muhammadtalalliaquat@gmail.com
+<div align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadtalalliaquat&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadtalalliaquat&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+</div>
 
-🌐 Portfolio:
-https://portfolio-talalliaquat.vercel.app/
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=muhammadtalalliaquat&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</div>
 
-💼 LinkedIn:
-https://www.linkedin.com/in/m-talalliaquat/
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadtalalliaquat&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+</div>
 
 ---
 
-<p align="center">
-⭐ If you like my work, consider giving a star to my repositories.
-</p>
+<div align="center">
+
+### 🤝 Let's build something great together
+
+I'm always happy to talk about new projects, ideas, or opportunities.<br/>
+**[Portfolio](https://portfolio-talalliaquat.vercel.app/)** · **[LinkedIn](https://www.linkedin.com/in/m-talalliaquat/)** · **[Email](mailto:muhammadtalalliaquat@gmail.com)**
+
+<sub>⭐ If you find my work useful, consider starring a repo. It means a lot!</sub>
+
+</div>
