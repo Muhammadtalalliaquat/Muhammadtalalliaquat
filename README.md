@@ -81,7 +81,7 @@
 |---|---|---|
 | **[XStream Media Player](https://github.com/Muhammadtalalliaquat/Xstream-Media-Player-Releases)** | Desktop IPTV player with live TV, movies, and series, cloud-synced accounts, and Picture-in-Picture | Electron · React · TypeScript · Vite · Firebase |
 | **Fashion Store** — [Frontend](https://github.com/Muhammadtalalliaquat/Frontend-fashion-store-web-app) · [Backend](https://github.com/Muhammadtalalliaquat/Back-end-Fashion-web-app-server) | Full-stack e-commerce web app for a fashion store | MongoDB · Express · React · Node |
-| **Chat App** — [Frontend](https://github.com/Muhammadtalalliaquat/Next-js-chat-app-project) · [Backend](https://github.com/Muhammadtalalliaquat/Back-end-sever-chat-app) | Real-time chat application | Next.js · Node · Express |
+| **NexServ Services Website** — [Frontend](https://github.com/Muhammadtalalliaquat/NexServ-frontend) · [Backend](https://github.com/Muhammadtalalliaquat/NexServ-backend) | Real-time chat application | Next.js · Node · Express |
 | **[DocuCraft](https://github.com/Muhammadtalalliaquat/DocuCraft)** | Short description of what DocuCraft does | TypeScript |
 
 ---
