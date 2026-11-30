@@ -28,7 +28,7 @@
 - 🧩 I write **clean, maintainable, reusable** code with a focus on performance
 - 📱 Experienced in **responsive UI** and **REST API** design and integration
 - 🖥️ I also build **cross-platform desktop apps** with Electron + React
-- 🌱 Currently learning **system design** and **cloud architecture**
+- 🌱 Currently working a project Xstream Media Player Desktop application
 - 🤝 Open to **freelance work, collaborations, and full-time roles**
 
 ---
